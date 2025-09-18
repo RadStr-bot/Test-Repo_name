@@ -1,0 +1,14 @@
+iri: e2e1e5e2-33c9-4c7e-9d12-8433fde73e28
+projectIri: e2e1e5e2-33c9-4c7e-9d12-8433fde73e28
+types:
+  - http://dataspecer.com/resources/local/package
+userMetadata:
+  label: {}
+  description: {}
+metadata:
+  creationDate: 2025-09-18T18:59:33.198Z
+  modificationDate: 2025-09-18T19:04:17.260Z
+_version: 1
+_exportVersion: 2
+_exportedAt: 2025-09-18T19:04:19.610Z
+_exportedBy: http://localhost:3100
